@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azul petróleo -->
+    <color name="petrol_blue_10">#001217</color>
+    <color name="petrol_blue_20">#00272F</color>
+    <color name="petrol_blue_30">#003D49</color>
+    <color name="petrol_blue_40">#0A5566</color>
+    <color name="petrol_blue_50">#136C80</color>
+    <color name="petrol_blue_60">#2E8599</color>
+    <color name="petrol_blue_80">#9AD4E3</color>
+    <color name="petrol_blue_90">#CCEBF3</color>
+    <color name="petrol_blue_95">#E5F5F9</color>
+
+    <!-- Verde veterinário -->
+    <color name="vet_green_10">#00210F</color>
+    <color name="vet_green_20">#00391B</color>
+    <color name="vet_green_30">#00522A</color>
+    <color name="vet_green_40">#1B6C3E</color>
+    <color name="vet_green_50">#358655</color>
+    <color name="vet_green_60">#4FA26D</color>
+    <color name="vet_green_80">#A6D9AF</color>
+    <color name="vet_green_90">#C6F1CD</color>
+    <color name="vet_green_95">#E4FBE7</color>
+
+    <!-- Neutros -->
+    <color name="white">#FFFFFF</color>
+    <color name="neutral_10">#191C1D</color>
+    <color name="neutral_20">#2E3132</color>
+    <color name="neutral_90">#E1E3E3</color>
+    <color name="neutral_95">#F0F1F1</color>
+    <color name="neutral_99">#FBFDFD</color>
+
+    <!-- Status widget -->
+    <color name="status_em_dia">#4FA26D</color>
+    <color name="status_proximo">#F2B705</color>
+    <color name="status_atrasado">#D64545</color>
+</resources>

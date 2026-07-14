@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MiroCare" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.MiroCare.Alarm" parent="Theme.MiroCare">
+        <item name="android:windowShowWhenLocked">true</item>
+        <item name="android:windowTurnScreenOn">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
